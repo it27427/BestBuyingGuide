@@ -1,0 +1,170 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bebas+Neue&family=Bungee&family=Caveat:wght@400..700&family=Cinzel:wght@400..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Unbounded:wght@200..900&display=swap");
+
+/*================================ FONT-FAMILIES ===============================*/
+:root {
+  --font-unbounded: "Unbounded", sans-serif;
+  --font-bebas: "Bebas Neue", sans-serif;
+  --font-nato-sans: "Noto Sans", sans-serif;
+  --font-archivo-black: "Archivo Black", sans-serif;
+  --font-lora: "Lora", serif;
+  --font-caveat: "Caveat", cursive;
+  --font-cinzel: "Cinzel", serif;
+  --font-bungee: "Bungee", cursive;
+}
+
+.font-unbounded {
+  font-family: var(--font-unbounded);
+}
+
+.font-bebas {
+  font-family: var(--font-bebas);
+}
+
+.font-noto-sans {
+  font-family: var(--font-nato-sans);
+}
+
+.font-archivo-black {
+  font-family: var(--font-archivo-black);
+}
+
+.font-lora {
+  font-family: var(--font-lora);
+}
+
+.font-caveat {
+  font-family: var(--font-caveat);
+}
+
+.font-cinzel {
+  font-family: var(--font-cinzel);
+}
+
+.font-bungee {
+  font-family: var(--font-bungee);
+}
+
+.text-8 {
+  font-size: 8px;
+}
+
+.text-10 {
+  font-size: 10px;
+}
+
+.text-12 {
+  font-size: 12px;
+}
+
+.text-14 {
+  font-size: 14px;
+}
+
+.text-16 {
+  font-size: 16px;
+}
+
+.text-18 {
+  font-size: 18px;
+}
+
+.text-20 {
+  font-size: 20px;
+}
+
+.text-24 {
+  font-size: 24px;
+}
+
+.text-28 {
+  font-size: 28px;
+}
+
+.text-32 {
+  font-size: 32px;
+}
+
+.text-36 {
+  font-size: 36px;
+}
+
+.text-40 {
+  font-size: 40px;
+}
+
+.text-48 {
+  font-size: 48px;
+}
+
+.text-56 {
+  font-size: 56px;
+}
+
+.text-64 {
+  font-size: 64px;
+}
+
+.text-72 {
+  font-size: 72px;
+}
+
+.text-80 {
+  font-size: 80px;
+}
+
+.text-96 {
+  font-size: 96px;
+}
+
+.text-128 {
+  font-size: 128px;
+}
+
+/* ============================ FONT-UTILITIES-END ========================= */
+
+dl,
+ol,
+ul {
+  margin: 0;
+}
+
+.mainnav {
+  height: 5rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background: #25343f;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+}
+
+.main-menu {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+}
+
+.main-menu-link {
+  color: #cfffe2;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color 0.4s ease-in-out;
+}
+
+.main-menu-link:hover:not(.active) {
+  color: yellow;
+  font-weight: 600;
+}
+
+.main-menu-link.active {
+  color: yellow;
+  font-weight: 600;
+}
+
+.navbar-brand span {
+  color: #59ce8f;
+}
